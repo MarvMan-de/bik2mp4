@@ -1,0 +1,28 @@
+# Compiled helpers & build artifacts
+build/
+dist/
+*.egg-info/
+*.exe
+
+# Proprietary DLLs & media files (never commit!)
+*.dll
+*.bik
+*.bk2
+*.mp4
+*.mkv
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

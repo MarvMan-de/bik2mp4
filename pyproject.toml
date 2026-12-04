@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bik2mp4"
+version = "1.0.0"
+description = "CLI tool to convert Bink 2 (.bk2 / .bik KB2*) and Bink 1 (.bik) videos to H.264/AAC MP4."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Marvin Mann" }]
+keywords = ["bink", "bink2", "bk2", "bik", "mp4", "ffmpeg", "video-converter", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Video :: Conversion",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/MarvMan-de/bik2mp4"
+Repository = "https://github.com/MarvMan-de/bik2mp4"
+Issues = "https://github.com/MarvMan-de/bik2mp4/issues"
+
+[project.scripts]
+bik2mp4 = "bik2mp4.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bik2mp4*"]
+
+[tool.setuptools.package-data]
+bik2mp4 = ["native/*.c"]
